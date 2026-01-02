@@ -1,0 +1,25 @@
+1. Profile Preview in team.php
+2. Member management
+3. Registration complete
+4. Dashboard
+
+6. Navbar
+7. Profile photo as profile tab
+8. Footer
+9. Beautify
+    - Member Registration ?
+    - Home page  
+    - Contact DONE
+    - About DONE
+    - Approval DONE
+    - management DONE
+10. Team - Role - Sections
+11. Lab Equipment
+    - Database
+    - New tab (Access Everyone)
+12. Event management
+13. assign_tasks.php
+14. create_events.php
+
+15. Approval Table styling correction
+16. Senior council manage members
